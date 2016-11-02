@@ -13,3 +13,7 @@ https://github.com/nathanleroux/PSVR_api
 ###Sony open source licenses, includes Morpheus bridge code access
 
 http://doc.dl.playstation.net/doc/psvr-oss/
+
+###Mac Morpheus, PS VR player for Mac
+
+https://github.com/emoRaivis/MacMorpheus
