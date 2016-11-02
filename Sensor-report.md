@@ -21,7 +21,7 @@
 * 22: short, Pitch
 * 24: short, Roll
 
-##Warning, accelerometer data seems to be raw data from the sensor, it must be displaced 4 bites to the right
+###Warning, accelerometer data seems to be raw data from the sensor, it must be displaced 4 bits to the right
 
 -Accelerometer 1
 
