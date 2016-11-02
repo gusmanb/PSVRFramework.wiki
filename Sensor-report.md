@@ -14,13 +14,17 @@
 ---First sensor group---
 
 * 18: short, Sensor 1 group sequence
+
 -Gyroscope 1
+
 * 20: short, Yaw
 * 22: short, Pitch
 * 24: short, Roll
+
 -Accelerometer 1
-* 26: short, X axis
-* 28: short, Y axis
+
+* 26: short, Y axis //Corrected
+* 28: short, X axis //Corrected
 * 30: short, Z axis
 * 32: short?, Unknown
 
@@ -32,9 +36,9 @@
 * 38: short, Pitch
 * 40: short, Roll
 -Accelerometer 2
-* 42: short, X axis
-* 44: short, Y axis
-* 46: short, Z axis
+* 42: short, Y axis //Corrected
+* 44: short, X axis //Corrected
+* 46: short, Z axis //Corrected
 * 47: byte, Unknown
 
 --General data--
