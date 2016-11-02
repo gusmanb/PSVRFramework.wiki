@@ -1,0 +1,15 @@
+###Extremely nice teardown of PSVR including all the internal chips
+
+https://www.ifixit.com/Teardown/PlayStation+VR+Teardown/69341
+
+###First attempt on C# to read sensor data based on the JS version
+
+https://github.com/tokkyo/PSVRTest
+
+###A lot of code for PS VR in C
+
+https://github.com/nathanleroux/PSVR_api
+
+###Sony open source licenses, includes Morpheus bridge code access
+
+http://doc.dl.playstation.net/doc/psvr-oss/
