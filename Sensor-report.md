@@ -25,8 +25,8 @@
 
 -Accelerometer 1
 
-* 26: short, Y axis //Corrected, it's the X value of the sensor, but it's mounted rotated on the headset
-* 28: short, X axis //Corrected
+* 26: short, X axis //It's the X value of the sensor, but it's mounted rotated on the headset
+* 28: short, Y axis //Corrected
 * 30: short, Z axis
 * 32: short?, Unknown
 
@@ -42,8 +42,8 @@
 
 -Accelerometer 2
 
-* 42: short, Y axis //Corrected
-* 44: short, X axis //Corrected
+* 42: short, X axis //Corrected
+* 44: short, Y axis //Corrected
 * 46: short, Z axis //Corrected
 * 47: byte, Unknown
 
