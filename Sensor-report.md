@@ -21,6 +21,8 @@
 * 22: short, Pitch
 * 24: short, Roll
 
+##Warning, accelerometer data seems to be raw data from the sensor, it must be displaced 4 bites to the right
+
 -Accelerometer 1
 
 * 26: short, Y axis //Corrected, it's the X value of the sensor, but it's mounted rotated on the headset
