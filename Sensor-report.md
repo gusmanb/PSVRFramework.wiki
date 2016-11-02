@@ -31,11 +31,15 @@
 ---Second sensor group---
 
 * 34: short, Sensor 2 group sequence
+
 -Gyroscope 2
+
 * 36: short, Yaw
 * 38: short, Pitch
 * 40: short, Roll
+
 -Accelerometer 2
+
 * 42: short, Y axis //Corrected
 * 44: short, X axis //Corrected
 * 46: short, Z axis //Corrected
