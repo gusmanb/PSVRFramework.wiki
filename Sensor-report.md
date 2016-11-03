@@ -4,7 +4,8 @@
 * Accelerometer data is raw data from the sensor, it must be displaced 4 bits to the right preserving sign
 
 ##These are the sensor report fields:
-
+* 00: byte, Button status mask, b0 = unknwon, b1 = volume down, b2 = volume up, b3 = mute
+* 01: byte, Unknown
 * 02: byte, Volume, 0 to 50
 * 08: byte, Status mask
 *       b0 = Worn 
