@@ -21,3 +21,6 @@ https://github.com/Swordfish90/PSVRVideoPlayer
 
 ####Sensor fusion algorithms in C#
 https://github.com/xioTechnologies/Open-Source-AHRS-With-x-IMU
+
+####Node JS code for PSVR Sensor read
+https://github.com/hrl7/node-psvr
