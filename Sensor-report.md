@@ -11,6 +11,10 @@
 *       b6 = Unknown
 *       b7 = Unknown
 
+###Six axis sensor model BMI055
+####Accelerometer configured at  ± 2g 1024 LSB/g
+####Gyroscope configured at 131.2f ± 250°/s: 131.2 LSB/°/s (need confirmation)
+
 ---First sensor group---
 
 * 18: short, Sensor 1 group sequence
@@ -21,7 +25,7 @@
 * 22: short, Pitch
 * 24: short, Roll
 
-###Warning, accelerometer data seems to be raw data from the sensor, it must be displaced 4 bits to the right
+###Warning, accelerometer data seems to be raw data from the sensor, it must be displaced 4 bits to the right preserving sign
 
 -Accelerometer 1
 
