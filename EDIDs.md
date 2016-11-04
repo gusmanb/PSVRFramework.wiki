@@ -82,9 +82,9 @@ The PSVR returns a binary blob which is decoded as this...
     0 native detailed modes
     Checksum: 0xa3 (valid)
 
-The EDID reported, however, appears to change when an external display is connected to the PSVR. This means it's internal processor (in the PU) is adjust according to the situation.
+The EDID reported, however, appears to change when an external display is connected to the PSVR. This means the internal processor (in the PU) is able to adjust according to the situation.
 
-An example is most notice here, when the AC-3 decoder in my TV is advertised. I am assuming that this is because the TV support ARC (Audio Return Channel).
+As an example, when my TV is plugged to the HDMI output (for social scree) the AC-3 decoder in my TV is advertised. I am assuming that this is because the TV support ARC (Audio Return Channel).
 
       Audio data block
         AC-3, max channels 5
@@ -98,6 +98,6 @@ An example is most notice here, when the AC-3 decoder in my TV is advertised. I 
 With another display attached I get another slightly different response.
 
 # Hey, where's the 90Hz mode?
-Good questions, come back here when you find out and explain it to us all ;-)
+Good question, come back here when you find out and explain it to us all ;-)
 
 
