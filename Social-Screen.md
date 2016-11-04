@@ -1,4 +1,4 @@
-The HDMI output of the PSVR is used for the 'Social Screen', a rendering of what the wear sees is displayed for your friends and family.
+The HDMI output of the PSVR is used for the 'Social Screen', a rendering of what the wearer sees is displayed for your friends and family.
 
 ## Cinematic Mode
 During Cinematic mode the display sent from the PC is reproduced on the social screen output, although it is re-rendered at the native mode of the attached screen. So an 720p image send from PC, will be upscaled to 1080p (if that's the native mode of your TV).
