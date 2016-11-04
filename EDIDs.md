@@ -1,5 +1,7 @@
 # EDIDs 
-The EDID system communicates to the PC what screen sizes that it supports, this has been standards since the CRT days - where sending a wrong screen size (vertical/horizontal refresh rate could actually kill a monitor)! For HDMI (and VGA) the EDIDs are read via I2C, normally out of an EEPROM in the device.
+The EDID system allows a display to communicate (to the PC) what screen sizes that it supports, this has been standard since the CRT days - where sending a wrong screen size (vertical/horizontal refresh rate) could actually kill a monitor!
+
+For HDMI (and VGA) the EDIDs are read via I2C, normally out of an EEPROM in the device.
 
 The PSVR returns a binary blob which is decoded as this...
 
@@ -80,7 +82,9 @@ The PSVR returns a binary blob which is decoded as this...
     0 native detailed modes
     Checksum: 0xa3 (valid)
 
-The EDID reported, however, appears to change when an external display is connected to the PSVR. Most noticeably here, when the AC-3 decoder in my TV is advertised. I am assuming that this is because the TV support ARC (Audio Return Channel).
+The EDID reported, however, appears to change when an external display is connected to the PSVR. This means it's internal processor (in the PU) is adjust according to the situation.
+
+An example is most notice here, when the AC-3 decoder in my TV is advertised. I am assuming that this is because the TV support ARC (Audio Return Channel).
 
       Audio data block
         AC-3, max channels 5
