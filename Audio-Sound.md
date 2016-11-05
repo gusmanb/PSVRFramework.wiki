@@ -14,3 +14,15 @@ Among the USB interfaces there are:
     INTERFACE 6: Vendor Specific - PS VR H.264 (Audio??)
 
 We have not located a control/trigger to make the USB Audio be output via the headphones.
+
+## Linux 
+Linux can play and record to the device whilst in Cinematic mode, you can specify a card number rather than name (which causes errors). This audio is mixed together with the audio from the HDMI stream and output via the headset, but not to the 'Social Screen'.
+
+    $ aplay -D "hw:CARD=1,DEV=0" --dump-hw-params -V stereo -c 2 -f S16_LE -r 48000 test.raw
+    $ arecord -D "hw:1,0" -c 1 -f S16_LE -r 48000 -V mono temp.raw
+
+The mixer (alsamixer -c1) shows adjustable sliders for pcm and mic, these not to affect the sound at all.
+
+In VR Mode, the audio (both HDMI and USB) is muted to the headset. The social screen continues to play the HDMI audio. Mic recording from the headset (to USB) continues to function OK.
+
+Normally in VR mode the PU will specially render sounds (as PS4 is not capable of this). It's probably unlikely that this will be supported on Linux as the format is propitiatory.
