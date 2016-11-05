@@ -21,8 +21,10 @@ Linux can play and record to the device whilst in Cinematic mode, you can specif
     $ aplay -D "hw:CARD=1,DEV=0" --dump-hw-params -V stereo -c 2 -f S16_LE -r 48000 test.raw
     $ arecord -D "hw:1,0" -c 1 -f S16_LE -r 48000 -V mono temp.raw
 
-The mixer (alsamixer -c1) shows adjustable sliders for pcm and mic, these not to affect the sound at all.
+The mixer ('$ alsamixer -c1') shows adjustable sliders for pcm and mic, these not to affect the sound at all.
+
+The Mic output can be muted via the button on the chord-bump, this mutes at the headset (not at the PS4/PC end) which is a 'good thing' for privacy. The chord-bump also has Vol-Up and Vol-Down buttons, which again work at the headset end.
 
 In VR Mode, the audio (both HDMI and USB) is muted to the headset. The social screen continues to play the HDMI audio. Mic recording from the headset (to USB) continues to function OK.
 
-Normally in VR mode the PU will specially render sounds (as PS4 is not capable of this). It's probably unlikely that this will be supported on Linux as the format is propitiatory.
+Normally in VR mode the PU would specially render sounds in a 3D landscape (as PS4 is not capable of this). It's probably unlikely that this will be supported on Linux as the format is propitiatory.
