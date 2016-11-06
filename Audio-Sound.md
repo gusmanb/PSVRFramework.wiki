@@ -15,6 +15,10 @@ Among the USB interfaces there are:
 
 We have not located a control/trigger to make the USB Audio be output via the headphones.
 
+## 3D Audio
+In VR Mode the Processing Unit renders 3D audio, and positions it in the sound scape. This audio is transfered via in USB in a propriatory format.
+https://www.audiokinetic.com/products/wwise-vr/
+
 ## Linux 
 Linux can play and record to the device whilst in Cinematic mode, you can specify a card number rather than name (which causes errors). This audio is mixed together with the audio from the HDMI stream and output via the headset, but not to the 'Social Screen'.
 
