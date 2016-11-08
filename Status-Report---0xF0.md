@@ -7,8 +7,8 @@ In reaction to a configuration change the PSVR will send the 0xF0 report.
                                 ** ?
                     ** Vol (00..32)
                  ** Status Bit field
-                      80   
-                      40 - HDMI Audio in
+                      80 - ?? Seen in USB logs...  
+                      40 - HDCP?
                       20 - Mute active (chord button)
                       10 - Headphones connected
                       08
