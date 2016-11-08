@@ -25,56 +25,56 @@ Command line parameters use the same parameter values as the UDP commands, the f
 
 These are the exposed commands:
 
-1. HeadsetOn:
+#### HeadsetOn:
 
 - UDP format: { "Command":"HeadsetOn" }
 - Command line: HeadsetOn
 
 Powers on the headset
 
-2. HeadsetOff:
+#### HeadsetOff:
 
 - UDP format: { "Command":"HeadsetOff" }
 - Command line: HeadsetOff
 
 Powers off the headset.
 
-2. EnableVRTracking:
+#### EnableVRTracking:
 
 - UDP format: { "Command":"EnableVRTracking" }
 - Command line: EnableVRTracking
 
 Enables the VR mode and powers on the HMD leds for head tracking.
 
-3. EnableVRMode:
+#### EnableVRMode:
 
 - UDP format: { "Command":"EnableVRMode" }
 - Command line: EnableVRMode
 
 Enables the VR mode without powering on the HMD leds.
 
-4. EnableCinematicMode:
+#### EnableCinematicMode:
 
 - UDP format: { "Command":"EnableCinematicMode" }
 - Command line: EnableCinematicMode
 
 Enables the cinematic mode.
 
-5. Recenter:
+#### Recenter:
 
 - UDP format: { "Command":"Recenter" }
 - Command line: Recenter
 
 Recenters the virtual screen on cinematic mode.
 
-6. Shutdown:
+#### Shutdown:
 
 - UDP format: { "Command":"Shutdown" }
 - Command line: Shutdown
 
 Shuts down the PS VR box (to power it on again the user must press the power button on the HMD cable).
 
-7. CinematicSettings:
+#### CinematicSettings:
 
 - UDP format: { "Command":"CinematicSettings", "Brightness":(value), "Size":(size), "Distance":(distance) }
 - Command line: CinematicSettings Brightness=(value) Size=(value) Distance=(value)
@@ -83,7 +83,7 @@ Changes the cinematic settings. Brightness values range from 0 (darker) to 32 (b
 
 These settings are trainsient.
 
-8. LedSettings:
+#### LedSettings:
 
 - UDP format: { "Command":"LedSettings", "LedA":(value), "LedB":(value), ... , "LedI":(value) }
 - Command line: CinematicSettings LedA=(value) LedB=(value) ... LedI=(value)
@@ -92,14 +92,14 @@ Changes bright intensity of the specified leds. Leds go from LedA to LedI, no ne
 
 These settings are trainsient.
 
-9. StoreSettings:
+#### StoreSettings:
 
 - UDP format: { "Command":"StoreSettings" }
 - Command line: StoreSettings
 
 Makes all transient settings permanent.
 
-10. DiscardSettings:
+#### DiscardSettings:
 
 - UDP format: { "Command":"DiscardSettings" }
 - Command line: DiscardSettings
