@@ -2,7 +2,7 @@
 
 In order to allow other apps to interact with the device without accessing the USB port, PSRVToolbox implements two ways of accessing these.
 
-First way is through UDP messages. The toolbox will listen for broadcast packets on port 14598. These packets should contain Json messages with the commands to execute.
+First way is through UDP messages. The toolbox will listen for broadcast packets on port 14598. These packets must contain Json messages with the commands to execute.
 
 Second way is through command line. If an instance of the toolbox is running and the correct parameters are specified on the command line it will contact the running one and apply the settings.
 
