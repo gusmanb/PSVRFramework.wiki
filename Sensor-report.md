@@ -1,10 +1,30 @@
+The information from the Accelerometers/Gyroscopes is sent as HID data and is streamed over USB Interface 4. It also contains some other information such as current volume, button presses (on Vol+, Vol- and Mute), display status, etc.
+
+    INTERFACE 4: Human Interface Device ====================
+     bLength            :    0x9 (9 bytes)
+     bDescriptorType    :    0x4 Interface
+     bInterfaceNumber   :    0x4
+     bAlternateSetting  :    0x0
+     bNumEndpoints      :    0x1
+     bInterfaceClass    :    0x3 Human Interface Device
+     bInterfaceSubClass :    0x0
+     bInterfaceProtocol :    0x0
+     iInterface         :    0x7 PS VR Sensor
+      ENDPOINT 0x83: Interrupt IN ==========================
+       bLength          :    0x7 (7 bytes)
+       bDescriptorType  :    0x5 Endpoint
+       bEndpointAddress :   0x83 IN
+       bmAttributes     :    0x3 Interrupt
+       wMaxPacketSize   :   0x40 (64 bytes)
+       bInterval        :    0x3
+
 ##Six axis sensor model BMI055
 * Accelerometer configured at  ± 2g 1024 LSB/g
 * Gyroscope configured at 131.2f ± 250°/s: 131.2 LSB/°/s (need confirmation)
 * Accelerometer data is raw data from the sensor, it must be displaced 4 bits to the right preserving sign
 
 ##These are the sensor report fields:
-* 00: byte, Button status mask, b0 = unknwon, b1 = volume down, b2 = volume up, b3 = mute
+* 00: byte, Button status mask, b0 = unknown, b1 = volume down, b2 = volume up, b3 = mute
 * 01: byte, Unknown
 * 02: byte, Volume, 0 to 50
 * 08: byte, Status mask
