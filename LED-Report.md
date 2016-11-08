@@ -17,4 +17,5 @@ Report 0x15 is the report to configure the HMD leds brightness.
 * 0F: byte?, unknown
 
 LED disposition
+
 ![LED disposition](https://raw.githubusercontent.com/gusmanb/PSVRFramework/master/LEDIdentification.png)
