@@ -12,7 +12,7 @@ Report 0x21 configures the cinematic mode settings:
 * 09: byte?, unknown
 * 0A: byte, brightness, range from 0 to 32
 * 0B: byte, mic feedback (sidetone), range from 0 (mute) to 5 (max)
+* 0C: byte? unknown
 * 0D: byte? unknown
-* 0E: byte? unknown
-* 0F: byte, resets VR mode? needs confirmation
-* 10: byte? unknown
+* 0E: byte, resets VR mode? needs confirmation
+* 0F: byte? unknown
