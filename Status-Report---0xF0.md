@@ -1,9 +1,17 @@
 In reaction to a configuration change the PSVR will send the 0xF0 report.
 
-For example Byte1/Bit2 is the 'is worn' sensor.
+     f0 00 aa 10 55 16 00 00 00 ff 00 00 12 00 00 00 00 00 00 00
 
-    f000aa105332000001ff0001120000
-    00000000
-    -
-    f000aa105132000000ff0001120000
-    00000000
+                                         ** ?
+                                       * VR mode (1 vr, 0 cine)
+                                ** ?
+                    ** Vol (00..32)
+                 ** Status Bit field
+                      80   
+                      40 - HDMI Audio in
+                      20 - Mute active (chord button)
+                      10 - HDMI In
+                      08
+                      04 - Cinematic mode
+                      02 - Headset Worn
+                      01 - Power On
