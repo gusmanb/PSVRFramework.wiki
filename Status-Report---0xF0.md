@@ -10,7 +10,7 @@ In reaction to a configuration change the PSVR will send the 0xF0 report.
                       80   
                       40 - HDMI Audio in
                       20 - Mute active (chord button)
-                      10 - HDMI In
+                      10 - Headphones connected
                       08
                       04 - Cinematic mode
                       02 - Headset Worn
