@@ -1,9 +1,9 @@
 Report 0x21 configures the cinematic mode settings:
 
-* 00: byte, unknown
+* 00: byte, unknown, presumes bit-field
 * 01: byte, screen size, range from 26 to 80
 * 02: byte, screen distance, range from 20 to 50
-* 03: byte?, unknown
+* 03: byte?, unknown, range from 0 to 41
 * 04: byte?, unknown
 * 05: byte?, unknown
 * 06: byte?, unknown
