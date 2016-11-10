@@ -1,0 +1,53 @@
+Report 0x21 configures the cinematic mode settings:
+
+{|
+! Byte offset
+! Length (in bytes)
+! Description
+|-
+| Header || 4 || 0x21, 0x00, 0xAA, 10
+|-
+| 0x00 || 1 || unknown, presumes bit-field
+|-
+| 0x01 || 1 || screen size (range from 26=small to 80=large)
+|-
+| 0x02 || 1 || screen distance (range from 20=near to 50=far)
+|-
+| 0x03 || 1 || unknown (range from 0 to 41)
+|-
+| 0x04 || 6 || unknown bytes
+|-
+| 0x0A || 1 || brightness (range from 0=dim to 32=bright)
+|-
+| 0x0B || 1 || localized mic feedback (range from 0=mute to 5=max)
+|-
+| 0x0C || 1 || unknown (range from 0 to 4 *)
+|-
+| 0x0D || 1 || unknown (range from 0 to 2 *)
+|-
+| 0x0E || 1 || unknown (range from 0 to 1 *)
+|-
+| 0x0F || 1 || unknown
+|}
+
+* 00: byte, unknown, presumes bit-field
+* 01: byte, screen size, range from 26 to 80
+* 02: byte, screen distance, range from 20 to 50
+* 03: byte?, unknown, range from 0 to 41
+* 04: byte?, unknown
+* 05: byte?, unknown
+* 06: byte?, unknown
+* 07: byte?, unknown
+* 08: byte?, unknown
+* 09: byte?, unknown
+* 0A: byte, brightness, range from 0 to 32
+* 0B: byte, mic feedback (sidetone), range from 0 (mute) to 5 (max)
+* 0C: byte? unknown, max value 4
+* 0D: byte? unknown, max value 2
+* 0E: byte, unknown, max value 1
+* 0F: byte? unknown
+
+(* max values are inferred from https://github.com/gusmanb/PSVRFramework/issues/23, in which the PSVR will return an error report if 'illegal' values are set)
+
+## VR Mode
+In VR mode is it noted that setting Byte 0x0E will cause the headset and Social Screen to 'resync', showing a cirle of dots for a short time. It is unknown what is changing.
