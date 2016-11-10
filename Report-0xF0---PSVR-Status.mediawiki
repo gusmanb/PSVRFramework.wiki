@@ -7,23 +7,23 @@ In reaction to a status/configuration change the PSVR will autonomously send the
 |-
 | Header || 4 || 0xF0, 0x00, 0xAA, 0x10
 |-
-| 0x00 || 1 || status bit-field, see below
+| 0x00 || 1 || Status bitfield, see below
 |-
-| 0x01 || 1 || current volume level (range from 0=quiet to 32=loud, steps of 2)
+| 0x01 || 1 || Current Volume level (range from 0=quiet to 32=loud, steps of 2)
 |-
-| 0x02 || 2 || unknown
+| 0x02 || 2 || unknown (always 0x00)
 |-
-| 0x04 || 1 || display on time counter (in minutes)
+| 0x04 || 1 || Display 'On Time' Counter (in minutes, reset when display turns off)
 |-
 | 0x05 || 1 || unknown byte (always 0xFF)
 |-
 | 0x06 || 1 || unknown byte (always 0x00)
 |-
-| 0x07 || 1 || VR mode active (no=0, yes=1, unknown=3)
+| 0x07 || 1 || VR Mode Active (no=0, yes=1, unknown=3)
 |-
 | 0x08 || 1 || unknown (always 0x12)
 |-
-| 0x09 || 6 || unknown
+| 0x09 || 6 || unknown (always 0x00)
 |}
 
 
@@ -42,9 +42,9 @@ Status Bitfield
 |-
 | Bit 4 = 0x10 || Headphones Connected 
 |-
-| Bit 5 = 0x20 || Mute Active (from button on chord)
+| Bit 5 = 0x20 || Mute Enabled (from button on chord)
 |-
-| Bit 6 = 0x40 || Unknown, suspect CEC host connected
+| Bit 6 = 0x40 || Unknown, Suspect CEC Host Connected
 |-
 | Bit 7 = 0x80 || Unknown
 |-
