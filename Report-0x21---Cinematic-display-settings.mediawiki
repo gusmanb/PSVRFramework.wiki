@@ -7,7 +7,7 @@ Report 0x21 configures the cinematic mode settings:
 |-
 | Header || 4 || 0x21, 0x00, 0xAA, 10
 |-
-| 0x00 || 1 || unknown, presumes bit-field
+| 0x00 || 1 || unknown, presumed to be bit-field
 |-
 | 0x01 || 1 || screen size (range from 26=small to 80=large)
 |-
