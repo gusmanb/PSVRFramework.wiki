@@ -1,3 +1,21 @@
+## The Processing Unit
+
+The Processing Unit contains two HDMI crossbar switches. These are used to route video into the PU's processor and to either the HMD and Social Screen. The processor performs different video actions depending the on current mode of the Processing Unit.
+
+### Cinematic Mode
+The Processing Unit takes the incoming video (from PS4/PC) and maps it onto a virtual screen. This processed image is fed to the HMD, giving the effect of being in-front of a large cinema screen where it's position is fixed in virtual space as the user move's their head. This only tracks head rotation, not the position (which would required data from the PS4 Camera.
+
+The output of the social screen is an exact copy of the video input (from PS4/PC).
+
+### VR Mode
+The processor receives a pre-distorted image from the PS4/PC. It de-distorts the right eye image and crops it slightly before outputting it the Social Screen, at whatever resolution that the Social Screen supports. The pre-distorted image is sent directly to the HMD, the PS4/PC must track the headset position and update the image accordingly.
+
+The Processing Unit does not alter the HMD image at all. The crossbar switch has the ability to render simple graphics, this is how the 'rotating circles' and other messages are displayed on the headset.
+
+In some game play modes, there is a 2nd video stream delivered via USB as H.264 video. This is decoded by the Processing Unit to display on the Social Screen (instead of the de-distorted image).
+
+![PSVR Video Routing](https://cloud.githubusercontent.com/assets/236907/20248557/cecb4252-a9a3-11e6-8b62-55a9af0d66e6.png) 
+
 # EDIDs 
 The EDID system allows a display to communicate (to the PC) what screen sizes that it supports, this has been standard since the CRT days - where sending a wrong screen size (vertical/horizontal refresh rate) could actually kill a monitor!
 
