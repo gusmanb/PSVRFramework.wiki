@@ -11,9 +11,9 @@ There are a number of other parameter, their function is unknown at this time.
 |-
 | 0x00 || 1 || unknown, presumed to be bit-field (set 0x80 or 0xC0)
 |-
-| 0x01 || 1 || Screen Size (range from 26=small to 80=large)
+| 0x01 || 1 || Cinematic Screen Size (range from 26=small to 80=large)
 |-
-| 0x02 || 1 || Screen Distance (range from 20=near to 50=far)
+| 0x02 || 1 || Cinematic Screen Distance (range from 20=near to 50=far)
 |-
 | 0x03 || 1 || unknown (range from 0 to 41??)
 |-
