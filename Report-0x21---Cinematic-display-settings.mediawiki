@@ -25,7 +25,7 @@ There are a number of other parameter, their function is unknown at this time.
 |-
 | 0x0C || 1 || Social Screen Resolution in VR mode (0=Auto, 1=1080p, 2=1080i, 3=720p, 4=480p)
 |-
-| 0x0D || 1 || Audio Source in HMD (0=Auto, 1=HDMI, 2=??)
+| 0x0D || 1 || Audio Source in HMD (0=Auto?, 1=HDMI, 2=None??)
 |-
 | 0x0E || 1 || Social Screen Frequency? (0=60Hz, 1=58Hz? Intermittent)
 |-
@@ -33,6 +33,3 @@ There are a number of other parameter, their function is unknown at this time.
 |}
 
 (* max values are inferred from https://github.com/gusmanb/PSVRFramework/issues/23, in which the PSVR will return an error report if 'illegal' values are set)
-
-VR Mode
-In VR mode is it noted that setting Byte 0x0E will cause the headset and Social Screen to 'resync', showing a cirle of dots for a short time. It is unknown what is changing.
