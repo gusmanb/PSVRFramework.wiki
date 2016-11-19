@@ -8,9 +8,9 @@ The Processing Unit takes the incoming video (from PS4/PC) and maps it onto a vi
 The output of the social screen is an exact copy of the video input (from PS4/PC).
 
 ### VR Mode
-The processor receives a pre-distorted image from the PS4/PC. It de-distorts the right eye image and crops it slightly before outputting it the Social Screen, at whatever resolution that the Social Screen supports. The pre-distorted image is sent directly to the HMD, the PS4/PC must track the headset position and update the image accordingly.
+The processor receives a pre-distorted image from the PS4/PC. It de-distorts the right eye image and crops it slightly before outputting it the Social Screen, at whatever resolution that the Social Screen supports (or optionally it can force resolution to be either 480p, 720p, 1080i or 1080p).
 
-The Processing Unit does not alter the HMD image at all. The crossbar switch has the ability to render simple graphics, this is how the 'rotating circles' and other messages are displayed on the headset.
+The pre-distorted image is sent directly to the HMD, the PS4/PC must track the headset position and update the image accordingly. The Processing Unit does not alter the HMD image at all. The crossbar switch has the ability to render simple graphics, this is how the 'rotating circles' and other messages are displayed on the headset.
 
 In some game play modes, there is a 2nd video stream delivered via USB as H.264 video. This is decoded by the Processing Unit to display on the Social Screen (instead of the de-distorted image).
 
