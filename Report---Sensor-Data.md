@@ -27,6 +27,7 @@ The information from the Accelerometers/Gyroscopes is sent as HID data and is st
 * 00: byte, Button status mask, b0 = unknown, b1 = volume down, b2 = volume up, b3 = mute
 * 01: byte, Unknown
 * 02: byte, Volume, 0 to 50
+
 * 08: byte, Status mask
 *       b0 = Worn 
 *       b1 = Display on
@@ -35,34 +36,37 @@ The information from the Accelerometers/Gyroscopes is sent as HID data and is st
 *       b4 = Earphone
 *       b5 = Unknown
 *       b6 = Unknown
-*       b7 = Unknown
+*       b7 = appears to alternate every second
+
+* 15: byte, unknown, Mode (bit 7 -> 0x00=Cine, 0x40=VR)
 
 ---First sensor group---
 
-* 18: short, Sensor 1 group sequence
+* 16: 3xbyte, Timestamp1 (in micro-seconds)
+* 19: byte, padding (0x00 seen)
 
 -Gyroscope 1
 
-* 20: short, Yaw
-* 22: short, Pitch
-* 24: short, Roll
+* 20: short, Yaw (signed, +ve turn left, -ve turn right)
+* 22: short, Pitch (signed, +ve look up, -ve look down)
+* 24: short, Roll (signed, +ve clockwise, -ve anticlock)
 
 -Accelerometer 1
 
 * 26: short, X axis //It's the X value of the sensor, but it's mounted rotated on the headset
 * 28: short, Y axis //Corrected
 * 30: short, Z axis
-* 32: short?, Unknown
 
 ---Second sensor group---
 
-* 34: short, Sensor 2 group sequence
+* 32: 3xbyte, Timestamp2 (in micro-seconds)
+* 35: byte, padding (0x00 seen)
 
 -Gyroscope 2
 
-* 36: short, Yaw
-* 38: short, Pitch
-* 40: short, Roll
+* 36: short, Yaw (signed, +ve turn left, -ve turn right)
+* 38: short, Pitch (signed, +ve look up, -ve look down)
+* 40: short, Roll (signed, +ve clockwise, -ve anticlock)
 
 -Accelerometer 2
 
@@ -85,7 +89,6 @@ The information from the Accelerometers/Gyroscopes is sent as HID data and is st
 * 58: byte?, Unknown
 * 59: byte?, Unknown
 * 60: byte?, Unknown
-* 61: byte?, Unknown
-* 62: byte?, Unknown
+* 61: short, Sampling Period (micro-seconds)
 * 63: byte, Packet sequence
 
