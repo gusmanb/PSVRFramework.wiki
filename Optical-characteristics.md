@@ -5,4 +5,11 @@
 - Screen to lens distance: 35.4mm
 - Distortion factors (K1 & K2): 0.22 / 0.24
 
+Chromatic aberration factors (scales, 0 is the lens center):
+
+* Red   -> Vertical: 1.0, Horizontal: 1.0
+* Green -> Vertical: 1.0078, Horizontal: 1.0091
+* Blue  -> Vertical: 1.0192, Horizontal: 1.0224
+
+
 If someone tears down an unit and measures the screen to lens distance we can achieve 100% accurate settings.
