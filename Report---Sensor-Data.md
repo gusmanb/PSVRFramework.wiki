@@ -42,7 +42,7 @@ The information from the Accelerometers/Gyroscopes is sent as HID data and is st
 
 ---First sensor group---
 
-* 16: 3xbyte, Timestamp1 (in micro-seconds)
+* 16: integer, Timestamp1 (in micro-seconds, rolls back at 0x00FFFFFF)
 * 19: byte, padding (0x00 seen)
 
 -Gyroscope 1
@@ -59,7 +59,7 @@ The information from the Accelerometers/Gyroscopes is sent as HID data and is st
 
 ---Second sensor group---
 
-* 32: 3xbyte, Timestamp2 (in micro-seconds)
+* 32: integer, Timestamp2 (in micro-seconds, rolls back at 0x00FFFFFF)
 * 35: byte, padding (0x00 seen)
 
 -Gyroscope 2
