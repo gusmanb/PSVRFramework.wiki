@@ -118,4 +118,13 @@ With another display attached I get another slightly different response.
 # Hey, where's the 90Hz mode?
 Good question, come back here when you find out and explain it to us all ;-)
 
+We can 'Override' the EDID on Windows and add the 90Hz and 120Hz screens, making these selectable via the normal Desktop properties. This was done via the CDU utility (https://www.monitortests.com/forum/Thread-Custom-Resolution-Utility-CRU?page=1).
+
+To install via CRU; start CRU, select PSVR 'monitor', import binary settings 'psvr_120.bin', hit OK and then restart the system.
+
+CRU can also output a '.inf' file which apparently can be loaded directly, without the need for CRU. I was not able to get this to work on my Window10 laptop.
+
+Both file are included here:
+[psvr_120.zip](https://github.com/gusmanb/PSVRFramework/files/605425/psvr_120.zip)
+
 
